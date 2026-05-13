@@ -1,0 +1,60 @@
+{
+  "styles": [
+    {
+      "id": "classic-cartoons",
+      "name": "Classic Cartoons",
+      "slug": "classic-cartoon-color-game",
+      "description": "Practice old-school toon color memory with classic animation-inspired prompts.",
+      "enabled": true
+    },
+    {
+      "id": "anime-icons",
+      "name": "Anime Icons",
+      "slug": "anime-color-guessing-game",
+      "description": "Practice high-contrast anime-inspired colors and character-part prompts.",
+      "enabled": true
+    },
+    {
+      "id": "superhero-toons",
+      "name": "Superhero Toons",
+      "slug": "superhero-cartoon-color-game",
+      "description": "Practice bold hero-inspired palette memory without claiming official affiliation.",
+      "enabled": true
+    },
+    {
+      "id": "retro-80s",
+      "name": "Retro 80s",
+      "slug": "80s-cartoon-color-game",
+      "description": "Practice warm, saturated retro cartoon color prompts.",
+      "enabled": true
+    },
+    {
+      "id": "retro-90s",
+      "name": "Retro 90s",
+      "slug": "90s-cartoon-color-game",
+      "description": "Practice nostalgic 90s-inspired toon color prompts.",
+      "enabled": true
+    },
+    {
+      "id": "mascot-characters",
+      "name": "Mascot Characters",
+      "slug": "mascot-color-guessing-game",
+      "description": "Practice mascot-style colors, badges, gloves, hats, and body-color prompts.",
+      "enabled": true
+    },
+    {
+      "id": "video-game-toons",
+      "name": "Video Game Toons",
+      "slug": "video-game-character-color-guessing",
+      "description": "Practice game-character-inspired toon color memory prompts.",
+      "enabled": true
+    },
+    {
+      "id": "random-mix",
+      "name": "Random Mix",
+      "slug": "random-toon-color-game",
+      "description": "Mix prompts from all enabled styles.",
+      "enabled": true
+    }
+  ]
+}

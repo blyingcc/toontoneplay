@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/cookie-policy/page": "/cookie-policy",
+  "/favicon.ico/route": "/favicon.ico",
+  "/flashcards/page": "/flashcards",
+  "/page": "/",
+  "/play/page": "/play",
+  "/practice/page": "/practice",
+  "/privacy-policy/page": "/privacy-policy",
+  "/robots.txt/route": "/robots.txt",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/terms-of-service/page": "/terms-of-service"
+}
